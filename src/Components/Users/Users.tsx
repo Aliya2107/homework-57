@@ -1,5 +1,5 @@
-import type { User } from "../../types";
-import UserItem from "../UserItem/UserItem";
+import type { User } from '../../types';
+import UserItem from '../UserItem/UserItem';
 
 interface Props {
   users: User[];

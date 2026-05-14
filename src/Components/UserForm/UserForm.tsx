@@ -1,5 +1,5 @@
-import { useState } from "react";
-import type { User } from "../../types";
+import { useState } from 'react';
+import type { User } from '../../types';
 
 interface Props {
   onAddUser: (user: User) => void;

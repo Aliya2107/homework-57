@@ -1,7 +1,7 @@
 import {useState} from 'react';
 import './App.css';
-import UserForm from './Components/UserForm/UserForm';
-import Users from './Components/Users/Users';
+import UserForm from './components/UserForm/UserForm';
+import Users from './components/Users/Users';
 import type { User } from './types';
 
 const App = () => {
@@ -18,7 +18,6 @@ const App = () => {
         <div className="col-4">
           <UserForm onAddUser={addUser} />
         </div>
-
         <div className="col-8">
           <Users users={users} />
         </div>
